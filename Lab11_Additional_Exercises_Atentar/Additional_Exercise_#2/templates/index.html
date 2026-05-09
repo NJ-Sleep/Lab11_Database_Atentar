@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance System</title>
+</head>
+<body>
+
+    <h1>Attendance Recording System</h1>
+
+    <form method="POST">
+
+        <label>Student Name:</label><br>
+        <input type="text" name="student_name" required><br><br>
+
+        <label>Date:</label><br>
+        <input type="date" name="date" required><br><br>
+
+        <label>Status:</label><br>
+        <select name="status">
+            <option value="Present">Present</option>
+            <option value="Absent">Absent</option>
+        </select><br><br>
+
+        <button type="submit">Save Attendance</button>
+
+    </form>
+
+    <br>
+    <a href="/records">View Attendance Records</a>
+
+</body>
+</html>
